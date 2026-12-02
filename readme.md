@@ -74,6 +74,8 @@ See Tailscale's [official list of integrations](https://tailscale.com/integratio
 - [eastlondoner/tailscale-ssl-proxy](https://github.com/eastlondoner/tailscale-ssl-proxy): Simple zero-config SSL reverse proxy for Tailscale users (LetsEncrypt certs).
 - [tailscale-network-topology-mapper](https://github.com/SimplyMinimal/tailscale-network-topology-mapper): A visual way to view your ACL rules for Tailscale.
 - [tailscale/tmemes](https://github.com/tailscale/tmemes): A meme generator for your tailnet!
+- [kcherry497/tailscale-kit](https://github.com/kcherry497/tailscale-kit): Dependency-free Python library, CLI and Bash helpers for the Tailscale API that mint single-use auth keys, clean up devices, check the policy and join containers to a tailnet.
+- [kcherry497/runpod-llm-starter](https://github.com/kcherry497/runpod-llm-starter): A desktop console that deploys an Ollama LLM on a RunPod GPU and reaches it privately over your tailnet, with no public port.
 
 <!-- END CONTENT -->
 
