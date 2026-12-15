@@ -43,6 +43,7 @@ A collection of awesome tools, templates, blog posts, talks, and other resources
 - [Liss is More | Tailscale](https://www.caseyliss.com/2024/3/27/tailscale): Casey Liss's review of Tailscale.
 - [Deploying Tailscale for a remote only company](https://angrydome.com/posts/2024-tailscale-deploy/): A blog post by Angrydome discusses the deployment of Tailscale in a fully remote company, highlighting its advantages over traditional VPNs.
 - [Traveling with Tailscale](https://mrkaran.dev/posts/travel-tailscale/): Karan Sharma discusses setting up a Tailscale exit node for secure internet access while traveling in Europe.
+- [Control Apple TV Over Tailscale and Kill 2 AM Ghost Wake-Ups](https://farfruit.net/engineering/companion-link-tailscale-sleep-sync): Engineering breakdown of Apple's Companion Link protocol over Tailscale and segmented VLANs, TCP 49153-to-49152 fail-fast routing, and stopping HDMI-CEC wake bugs without background wake loops.
 
 ## Integrations
 
