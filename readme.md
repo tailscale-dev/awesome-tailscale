@@ -74,7 +74,7 @@ See Tailscale's [official list of integrations](https://tailscale.com/integratio
 - [eastlondoner/tailscale-ssl-proxy](https://github.com/eastlondoner/tailscale-ssl-proxy): Simple zero-config SSL reverse proxy for Tailscale users (LetsEncrypt certs).
 - [tailscale-network-topology-mapper](https://github.com/SimplyMinimal/tailscale-network-topology-mapper): A visual way to view your ACL rules for Tailscale.
 - [tailscale/tmemes](https://github.com/tailscale/tmemes): A meme generator for your tailnet!
-- [andy-product/pocket7erm](https://github.com/andy-product/pocket7erm): A persistent shell on your PC, reachable from your own phone over Tailscale with owner-only HTTPS.
+- [andy0614-product/pocket7erm](https://github.com/andy0614-product/pocket7erm): A persistent shell on your PC, reachable from your own phone over Tailscale with owner-only HTTPS.
 
 <!-- END CONTENT -->
 
