@@ -48,6 +48,8 @@ A collection of awesome tools, templates, blog posts, talks, and other resources
 
 See Tailscale's [official list of integrations](https://tailscale.com/integrations).
 
+- [Aglit](https://github.com/Aglit-AI/monorepo): Open-core remote desktop for Macs and Windows PCs with Tailscale sign-in for its self-hosting preview (build from source).
+
 ## Other
 
 - [tailscale/golink](https://github.com/tailscale/golink): A private shortlink service for tailnets.
